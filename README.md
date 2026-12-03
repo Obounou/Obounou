@@ -43,6 +43,10 @@
   <img src="https://img.shields.io/badge/NLP-003B73?style=for-the-badge"/>
   <img src="https://img.shields.io/badge/Generative%20AI-EF4135?style=for-the-badge"/>
   <img src="https://img.shields.io/badge/LLM-0055A4?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/MCP-6D5DFB?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Ollama-111111?style=for-the-badge&logo=ollama&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Groq-F55036?style=for-the-badge"/>
   <img src="https://img.shields.io/badge/Data%20Analytics-003B73?style=for-the-badge"/>
   <img src="https://img.shields.io/badge/Business%20Intelligence-EF4135?style=for-the-badge"/>
   <img src="https://img.shields.io/badge/Streamlit-EF4135?style=for-the-badge&logo=streamlit&logoColor=white"/>
@@ -53,6 +57,34 @@
 ---
 
 ## Featured Projects
+
+<table>
+<tr>
+<td width="100%" valign="top">
+
+<h3 align="center">🛡️ CommerceGuard AI — Human-in-the-Loop Operations Agent</h3>
+
+<p align="center">
+Agentic AI system that detects and explains e-commerce anomalies across orders, invoices and inventory, then pauses every sensitive action for human approval.
+</p>
+
+<p align="center">
+<b>LangGraph • MCP • Streamlit • Groq/Ollama • Olist Data • Langfuse • n8n</b>
+</p>
+
+<p align="center">
+✅ 277 automated tests &nbsp;•&nbsp; 🔐 Human validation &nbsp;•&nbsp; 📊 Real anonymized e-commerce data &nbsp;•&nbsp; 🔁 Local fallback model
+</p>
+
+<p align="center">
+<a href="https://github.com/Obounou/CommerceGuardAI"><b>Explore the project →</b></a>
+</p>
+
+</td>
+</tr>
+</table>
+
+<br>
 
 <table>
 <tr>
